@@ -30,8 +30,9 @@ sources:
     note: >-
       Part I contains Chapters 0 (pp. 117–159), I (pp. 160–179) and II (pp. 180–203); Part II contains Chapters III
       and IV. Chapters 0 and II, and the statements of Ch. I (proved in Ch. IV, in Part II), are formalized along the
-      printed argument, apart from the complex-analytic material of Ch. 0 (analytic spaces and covers, §7). The
-      statements that the paper cites, states without proof or leaves to the reader are assumed and not proved.
+      printed argument, except that the analytic material of Ch. 0 is stated and, beyond a few deductions, not
+      proved. The statements that the paper cites, states without proof or leaves to the reader are assumed and not
+      proved.
     license: "All rights reserved (Annals of Mathematics); the paper is not redistributed, short quotations only"
     author_endorsement: "n/a"
   - title: "Resolution of Singularities of an Algebraic Variety Over a Field of Characteristic Zero: II"

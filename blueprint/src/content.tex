@@ -16,8 +16,9 @@ to the reader are formalized as statements (definitions of type \texttt{Prop}) a
 proved: this covers Ch.~0 \S\S1--2 (algebraic part), the remaining parts of \S4, \S6
 (algebraic case) and Ch.~I \S4.  The deductions that the paper prints between these statements are
 proved, with the statements they use as explicit hypotheses (for example assertions (a) and (b) of
-Ch.~0 \S2, p.~124).  The analytic material (analytic spaces in Ch.~0 \S\S1--2
-and the analytic cases of \S\S3--6, and all of \S7) is out of scope.
+Ch.~0 \S2, p.~124).  The analytic material (analytic spaces in Ch.~0 \S\S1--2,
+the analytic cases of \S\S3--6, and \S7) is formalized as statements; apart from a few
+deductions (footnote~10 of p.~121, pp.~126--128, 150 and~153--154), none of it is proved.
 
 Conventions of the formalization (see the module headers for details): subschemes are
 coherent sheaves of ideals; containment is reverse inclusion of ideal sheaves; dimensions
@@ -201,6 +202,12 @@ The codimension of Ch.~I, p.~163, as printed: the least $\dim_x(V)$ over the poi
 \section{Generalities on schemes (Ch.~0 \S1, algebraic part)}
 \inputleanmodule{Hironaka.Ch0.Generalities}
 
+\section{Analytic spaces, Stein spaces, complexification and analytic covers (Ch.~0 \S1, pp.~119--122)}
+\inputleanmodule{Hironaka.Ch0.AnalyticSpaces}
+\inputleanmodule{Hironaka.Ch0.AnalyticCovers}
+\inputleanmodule{Hironaka.Ch0.AnalyticSpacesClaims}
+\inputleanmodule{Hironaka.Ch0.AnalyticTheoremsABReal}
+
 \section{Invertible ideals and codimension one (Ch.~0 \S5, Definition~2)}
 Definition~2 (p.~141) asserts, without proof or citation, that for a reduced subscheme $E$ of a
 non-singular algebraic scheme the sheaf of ideals of $E$ is invertible ``or, equivalently,'' $E$ is
@@ -246,6 +253,28 @@ Introduction (p.~116).
 \inputleanmodule{Hironaka.Ch0.BlowingUpLocality}
 \inputleanmodule{Hironaka.Ch0.BlowingUpCharts}
 \inputleanmodule{Hironaka.Ch0.BlowingUpClosed}
+\inputleanmodule{Hironaka.Ch0.BlowingUpProjectiveClosed}
+
+\section{Blowing-up in the analytic case; the first definition of projective for analytic spaces (Ch.~0 \S2)}
+\inputleanmodule{Hironaka.Ch0.AnalyticMonoidal}
+\inputleanmodule{Hironaka.Ch0.AnalyticBlowingUpClaims}
+\inputleanmodule{Hironaka.Ch0.AnalyticBlowingUpDeductions}
+
+\section{Analytic spaces: multiplicity, normal flatness, normal crossings, meromorphic applications, modifications (Ch.~0 \S\S3--6, analytic case)}
+\inputleanmodule{Hironaka.Ch0.AnalyticVocabulary}
+\inputleanmodule{Hironaka.Ch0.AnalyticEquimultiplicity}
+\inputleanmodule{Hironaka.Ch0.AnalyticRationalApplication}
+\inputleanmodule{Hironaka.Ch0.AnalyticZariskiSpace}
+
+\section{Generalizations and problems in the analytic case (Ch.~0 \S7, pp.~150--160)}
+\inputleanmodule{Hironaka.Ch0.AnalyticSuccessions}
+\inputleanmodule{Hironaka.Ch0.AnalyticKaehler}
+\inputleanmodule{Hironaka.Ch0.AnalyticMainTheorems}
+\inputleanmodule{Hironaka.Ch0.AnalyticCorollaryThree}
+\inputleanmodule{Hironaka.Ch0.TheoremADeductions}
+\inputleanmodule{Hironaka.Ch0.AnalyticMainTheorems2}
+\inputleanmodule{Hironaka.Ch0.AnalyticMainTheorems3}
+\inputleanmodule{Hironaka.Ch0.QuestionM}
 
 \section{Algebraic varieties and algebraic schemes (Ch.~0 \S3, pp.~130--131)}
 \inputleanmodule{Hironaka.Ch0.AlgebraicVarieties}
@@ -856,6 +885,7 @@ invertible ideal that the reduction uses tacitly (gaps filled), and the affirmat
 \inputleannode{def:0.5-eliminates-indeterminacy}
 \inputleannode{thm:0.5-question-E}
 \inputleannode{cor:0.5-question-E-integral}
+\inputleanmodule{Hironaka.Ch0.RationalApplicationRemarks}
 
 Corollary~1 of Main Theorem~II (pp.~143--144): the trivialization of a system of coherent sheaves of ideals.
 

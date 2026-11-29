@@ -1319,7 +1319,7 @@ Argued by reference to the preceding paragraph.  Proved, from (b), the claim of 
 sentence of p. 128 (`CoherentIdealsClosedInIdeals`, stated without argument; assumed, as in the paper, it supplies the
 membership of the constructed object in `𝒥*(𝔄l/B)`): `existenceOfBlowingUpCoherentIdeals_of_annihilator`
 (`Hironaka/Ch0/BlowingUpIdealsCoherent.lean`).  Only the algebraic case is
-stated (the analytic case is out of scope). -/
+stated here; the analytic case is `ExistenceOfBlowingUpAnalyticCoherentIdeals` (`Hironaka/Ch0/AnalyticBlowingUpClaims.lean`). -/
 @[blueprint "prop:0.S2-existence-coherent-ideals"
   (statement := /-- We can easily deduce the existence theorem of blowing-up in the category $\mathcal J^*(\mathcal{A}l/\mathbf B)$ from
     that in $\mathcal M^*(\mathcal{A}l/\mathbf B)$. (See the preceding paragraph where we deduce the existence theorem

@@ -47,8 +47,7 @@ take `HironakaCitedResultsCh0`.
 
 ## Scope
 
-Not formalized:
-- the analytic statements of Ch. 0 (analytic spaces and covers, §7, and the complex-analytic sentence of p. 132).
+The analytic statements of Ch. 0 (§§1–7) are stated but, apart from a few deductions, not proved.
 
 Theorem III^N and Main Theorem III(N, n) of Ch. I §4, which the paper leaves to the reader, are stated but not proved.
 
